@@ -1,0 +1,20 @@
+{
+    "name": "molitvapamyaty-scraper",
+    "version": "1.0.0",
+    "description": "Scraper to download molitvapamyaty.ru from readymag and prepare for self-hosting",
+    "main": "scraper.js",
+    "scripts": {
+        "scrape": "node scraper.js",
+        "scrape:verbose": "DEBUG=website-scraper node scraper.js"
+    },
+    "keywords": [
+        "scraper",
+        "website"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "puppeteer": "^21.0.0",
+        "axios": "^1.6.0"
+    }
+}
